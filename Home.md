@@ -24,7 +24,7 @@ EGC stands for Exam Grade Calculation (Exam Grade Calculator). This tool helps y
 - Does not support custom grading weightage.
 - Results may vary depending on rounding policies in your school.
 
-## Planned Features
+## Planned Features (Roadmap)
 - Support for custom grading weightage.
 - Dark mode.
 - Mobile-friendly enhancements.
@@ -39,13 +39,6 @@ You can try, but the results may not be accurate unless your grading system matc
 
 ### What do I do if my required grade is unrealistic?
 Consider reaching out to your teacher or counselor for additional support.
-
-## Roadmap
-- [x] Initial project setup (Completed: Jan 2025)
-- [x] Design user interface (Completed: Jan 2025)
-- [x] Implement core calculation functionality (Completed: Jan 2025)
-- [x] Finalize and test calculations (Completed: Jan 2025)
-- [ ] Add dark mode support (Planned: Apr 2025)
 
 ## Special Thanks
 
